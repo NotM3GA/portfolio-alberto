@@ -1,0 +1,22 @@
+PORTFOLIO PERSONALE - ALBERTO ZANATTA
+
+COME APRIRLO SUL PC
+1. Estrai TUTTO il contenuto dello ZIP in una cartella.
+2. Apri index.html con Chrome, Edge, Firefox o Safari.
+3. Il sito si costruisce con i cursori. In basso a destra puoi saltare o rivedere l'animazione.
+
+CONTENUTO
+- index.html: testi, sezioni, contatti e link.
+- styles.css: grafica e adattamento a telefono e PC.
+- app.js: menu, filtri e demo interattive.
+- build.js e build.css: animazioni di costruzione con cursori.
+- favicon.svg: icona del sito.
+- cv/Alberto-Zanatta-CV.pdf: il CV originale scaricabile.
+
+Non servono installazioni o abbonamenti. Il sito e le demo funzionano localmente; i link Instagram richiedono Internet e il pulsante email apre l'app di posta.
+Le demo non sono collegate a impianti, dispositivi o conti reali.
+
+MODIFICHE E PUBBLICAZIONE
+Modifica i testi in index.html con un editor di testo. Mantieni tutti i file e le cartelle nelle stesse posizioni.
+Per pubblicarlo su un hosting statico, carica il contenuto di questa cartella, inclusa la cartella cv.
+L'archivio include il CV e i contatti che hai scelto di inserire nel portfolio.
